@@ -1,0 +1,3 @@
+requests==2.34.2
+httpcore==1.0.9
+certifi==2026.11.20
